@@ -1,0 +1,27 @@
+Airport Board — 4.3 inch Freenove — Arduino IDE settings
+
+Sketch folder: airport_43 (open that folder, not a parent folder with two .ino files)
+
+Board: ESP32S3 Dev Module
+PSRAM: OPI PSRAM
+Flash Size: 16MB
+Partition Scheme: 16M Flash (3MB APP/9.9MB FATFS)
+USB CDC On Boot: Enabled
+Flash Mode: QIO 80MHz
+Upload Speed: 921600
+Erase All Flash Before Sketch Upload: Disabled
+
+Use the Type-C port that shows up as CH340. Select that COM port. Upload. Press RESET once if needed.
+
+Libraries (Library Manager or copy from libraries/ in this repo into Documents\Arduino\libraries):
+- GFX Library for Arduino
+- ArduinoJson
+- TJpg_Decoder
+
+Touch files XPT2046_Touchscreen.h and XPT2046_Touchscreen.cpp sit in the sketch folder. Leave them there.
+
+Panel clock in the sketch stays 9000000. Bounce stays 272 * 20. Leave both.
+Touch map 3800 to 170, and 250 to 3800, then both axes flip. Leave it.
+Prefs name: board
+
+This is the Airport Board 4.3 product (map + BOARD arrivals/departures). It is not the plain plane tracker sketch and not the 7 inch Waveshare board.

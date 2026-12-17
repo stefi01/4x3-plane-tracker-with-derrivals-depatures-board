@@ -1,0 +1,10 @@
+﻿Airport Board 4.3 inch (Freenove FNK0115B). Firmware 3.64.
+Board ESP32-S3. Flash download tool: SPI SPEED 80MHz, SPI MODE DIO, DoNotChgBin ticked, do not press ERASE.
+Arduino Tools for this export: ESP32S3 Dev Module, Flash Size 16MB, Partition Scheme 16M Flash (3MB APP/9.9MB FATFS), PSRAM OPI, Flash Mode QIO, USB CDC On Boot Enabled.
+
+0x0      airport_43.ino.bootloader.bin
+0x8000   airport_43.ino.partitions.bin
+0xe000   boot_app0.bin
+0x10000  airport_43.ino.esp32s3.bin
+
+All four files. The app bin goes at 0x10000. airport_43.ino.bin is the same app image as airport_43.ino.esp32s3.bin.

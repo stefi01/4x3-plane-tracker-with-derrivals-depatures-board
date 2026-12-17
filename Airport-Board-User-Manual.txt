@@ -1,0 +1,184 @@
+Airport Board
+
+What this is
+
+This panel is a live map of the planes around one airport, plus a departures and arrivals board.
+It needs Wi-Fi. It does not need an app, an account, a subscription, or an antenna of your own.
+You pick the airport. The map, the weather, the clock, and the board all follow that field.
+
+The two panels
+
+One copy is for the Freenove 4.3 inch panel, 480 by 272.
+The other is for the Waveshare 7 inch panel, 800 by 480.
+The buttons are the same. Where the 4.3 inch panel has an extra control, this book says so.
+The 4.3 inch panel has a screen saver and an update from the SD card. The 7 inch panel does not.
+
+First switch-on
+
+Plug the panel in. The first picture is the map.
+The top left says NO WIFI until a network is saved.
+Tap SETUP. That opens the location page. The Wi-Fi button is on the DISPLAY tab, at the bottom.
+On the Wi-Fi page, tap SCAN, tap the network name, type the password, and tap SAVE.
+The panel keeps that network for itself. If this chip was used for something else before, type the network again here.
+The mark at the top right is Wi-Fi. When it is connected, the top left changes to a version, a number of seconds, and a count of planes.
+RESET WIFI forgets only the network.
+FACTORY, on that same page, clears the network, the airport, and the settings on this panel. You will enter them again. It does not erase settings that belong to a different program on the same chip.
+
+Pick the airport
+
+SETUP opens LOCATION.
+The four letters are the airport code. Tap a letter to change it. The arrows on either side of the city name walk through airports stored on the panel.
+ZIP / CITY is the search. Type a US zip code, a city name, or an airport code, then tap FIND. Tap one of the airports it offers.
+A zip code uses the five digits. An airport code is the letters, such as KFAT. A city name is the city, such as Fresno.
+TYPE LAT and TYPE LON are for typing a latitude or a longitude. N and S nudge the latitude. W and E nudge the longitude. North and east are positive. South and west are negative.
+APPLY FIELD saves the airport and the panel restarts. Wait for it to come back.
+Until you change it, the airport is KFAT, Fresno.
+The map is centered on that airport. The city name sits under the center dot.
+
+The home map
+
+The rings are distance from your airport. The middle dot is the field. N, E, S, and W mark the compass.
+A plane at or above 20,000 feet is blue. From 5,000 feet up to that, it is white. Below 5,000 feet it is amber.
+MARKERS, which is the start, draws an arrow for each plane. NUMBERS draws the flight number instead. That choice is on SETUP, DISPLAY.
+Tap a plane to open that flight.
+ZOOM - and ZOOM + change how far the rings reach. The label is the range in nautical miles, and it starts at 25. The smallest is 5. The largest is 250. Below 25 the step is 5 miles. From 25 upward the step is 10. SETUP, DISPLAY, has the same range, changed by 5 each tap.
+The map does not slide. Zoom is how you look farther out or closer in.
+The top left is the live line. It shows the version, how many seconds since the last plane read, and how many planes are in range. It can also say MAP while the picture loads, TRAFFIC while the planes load, none in range, or NO WIFI.
+Planes are read about every 10 seconds.
+SAT is the map picture at the start. STREET is the other picture. OFF leaves the rings and the planes on the dark background. Those three are on SETUP, DISPLAY.
+DARK is the start. DAY is the lighter colors. LIGHT is LOW, MED, or HIGH, and HIGH is the start.
+
+The clock
+
+The top right is the local clock for the airport you picked. It shows the time, the date, then sunrise and sunset.
+Those sun times are worked out from the airport. You do not type a sunrise, a sunset, or a time-zone offset.
+Tap the clock to open the clock page. That page has the large time, SUN UP, SUN DOWN, and the weather at the field.
+Summer and winter time follow the airport on their own. Most of the US moves forward in spring and back in autumn. Places that do not change, such as Hawaii and most of Arizona, stay on standard time.
+There is no summer switch and no winter switch. On the 4.3 inch DISPLAY page the word SUMMER or WINTER is only a label, so you can see which one the clock is using. Tapping the word does not change the time.
+If the clock page says it is waiting for the live clock, the panel does not have the date from the network yet. Sunrise and sunset fill in after that.
+
+Weather
+
+Tap WX.
+The airport code, the temperature, and a short word sit on the map. The word can be clear, partly cloudy, cloudy, fog, rain, snow, thunder, tornado, or windy. At night a clear sky is not called sunny.
+Under the map: wind direction in degrees, wind in knots and miles per hour, humidity, and air quality.
+Air quality words are good, moderate, bad, unhealthy, severe, and hazardous.
+F is Fahrenheit and is the start. C is Celsius. Change it on SETUP, DISPLAY.
+If the line says waiting for live weather, Wi-Fi is up and the weather has not arrived yet.
+
+The plane list
+
+Tap LIST.
+The columns are call sign, aircraft type, altitude in feet, knots, and miles per hour.
+Tap a row to open that flight. Tap the bottom of the list for the next page. The 7 inch page says next page. The 4.3 inch page says tap a row, and a tap at the bottom still turns the page.
+Twelve rows are on one page.
+If none are in range, it says none in range. If a filter is on and nothing passes it, it says none match.
+
+One flight
+
+The flight page shows the flight number, the maker and the type, the registration, and the airline, when the feed has them.
+It shows where the plane departed and where it is landing when the city is known. A missing city is left blank. Nothing is guessed.
+The line departed from is the origin stored for that flight. The line landing in is the destination stored for that flight. Those two lines are not forced to the airport you picked.
+It also shows altitude, ground speed in knots and miles per hour, heading, the highest speed seen while that plane has been on this map, and the squawk code.
+Seats, a typical cruise speed, and the owner appear only when that information is already known. Many flights will not have them.
+BACK or HOME leaves the page.
+
+The field page
+
+Tap FIELD.
+This page shows your airport code, the city, and the tower and ATIS frequencies when that airport is stored on the panel.
+NEAREST is the closest plane, with its distance and altitude.
+The rows below are call sign, type, altitude, distance in nautical miles, and the bearing from the field.
+The 7 inch page shows seven rows, then next page. The 4.3 inch page shows up to eight rows.
+
+The board
+
+Tap BOARD.
+The board is black flaps with amber letters.
+DEPARTURES and ARRIVALS sit under the airport code. Departures show where the plane is going. Arrivals show where it came from.
+The columns are TIME, FLIGHT, TO or FROM, and STATUS.
+AT GATE means it is sitting at the field.
+TAXI means it is moving slowly on the field.
+TAKEOFF means it is climbing away.
+DEPARTED means it has left and is still nearby.
+INBOUND means it is flying toward the field.
+APPROACH means it is descending toward the field.
+LANDING means it is on short final.
+LANDED means it has just arrived and is still slow on the field.
+The clock at the top of the board is local time.
+A time in amber is an estimate for a plane that is still in the air, based on how far out it is and how fast it is moving. Every other time is the current local time, because that flight is happening now.
+The line at the bottom starts with NOW and names the closest flight on that side. If the cities are still loading it says NOW reading flights. If nothing qualifies it says NOW quiet.
+A row is drawn only when the city is known, and only for a plane inside about 30 miles. There are no gate numbers, no paper timetable, and no delay or cancel flags.
+The status comes from where the plane is, how high it is, how fast it is moving, and whether it is climbing or descending. There is no scheduled time to compare with the clock, so the status is never on time or delayed.
+The airport code and the city at the top are the field you picked. They are not the origin of each flight. On DEPARTURES the city in the row is where that flight is going. On ARRIVALS the city in the row is where that flight came from.
+A row can appear when the plane is inside about 30 miles of that field, even if the flight left a nearby airport. A departure from San Francisco can show while the field is Oakland, because those airports are close. Open the flight to read where it departed and where it is landing. The city on the board does not name the airport the flight left.
+DEPARTED means the plane is still inside about 30 miles, higher than 1,500 feet, and heading away from your field. That status does not read the origin or the destination.
+This is for watching the field, not for catching a flight. If few receivers are near that airport, the board stays quiet.
+The board uses the same planes as the map, which refresh about every 10 seconds. While the board is open, one missing city is looked up about every 4 seconds. The first rows can take a short while.
+If it says quiet, go back to the map, raise the range, and open BOARD again.
+
+Quakes
+
+Tap QUAKE.
+The list is quakes within 500 miles of your airport, magnitude 2.5 and higher. Tap a row for that quake.
+USA and WORLD open the wider lists. A magnitude of 4 or more is amber.
+ALERTS, on SETUP, DISPLAY, starts off. When it is on, a bar on the home map names a quake within about 150 miles. Tap that bar for the details. After you open it, that same quake stays off the bar until a newer one.
+
+Tools
+
+Open SETUP, then TOOLS. Every option on that page starts off.
+TRAIL draws a short line behind each plane on the map. The line is only the path since that plane showed up, about every 10 seconds, and it keeps the last 16 points. Tap TRAIL to turn it on. Tap it again to turn it off.
+ALT, SQ, AIR, and TYPE hide planes that do not match. Off means the map, the list, the field page, and the board show every plane in range.
+ALT GND is under 1,000 feet. ALT LOW is 1,000 to 18,000 feet. ALT HIGH is 18,000 feet and above.
+SQ 1200 is the usual VFR code. SQ EMG is 7500, 7600, or 7700.
+AIR steps through the flight-number letters overhead, then back to off.
+TYPE steps through the aircraft types overhead, then back to off.
+CLEAR turns those four filters off. It leaves the trail as you set it.
+The line under the buttons says how many planes pass the filter, out of how many are in range.
+
+Display settings
+
+SETUP has four tabs: DISPLAY, LOCATION, TOOLS, and ABOUT.
+RANGE is the same miles as the zoom buttons.
+MAP is STREET, SAT, or OFF. SAT is the start.
+MODE is DARK or DAY. DARK is the start.
+LIGHT is LOW, MED, or HIGH. HIGH is the start.
+SATELLITE and MAP repeat the SAT and STREET choice.
+F and C choose Fahrenheit or Celsius.
+STORMS starts off. When it is on, storm shading is drawn on the map and refreshed about every 5 minutes. It needs Wi-Fi and the map picture.
+ALERTS is the home-map quake bar. It starts off.
+MARKERS or NUMBERS chooses arrows or flight numbers.
+WIFI opens the network page.
+On the 4.3 inch panel, SCREEN SAVER is also here. OFF is the start. 2m, 5m, and 15m are how long the panel waits with no touch before the saver starts. It then shows JPG pictures from the SD card, about one every 10 seconds. Use a FAT32 card. Tap the screen to come back. If it says no SD card, or no jpg names found, check the card and the file names.
+The word SUMMER or WINTER on that 4.3 inch page is the clock label from the section above. It is not a setting.
+
+About and updates
+
+ABOUT shows HOME FIELD and the firmware version.
+CHECK and INSTALL report updates by cable. They do not download a new program by themselves.
+On the 4.3 inch panel, FROM SD reads an update file from the card. Name the file HFS.BIN and tap FROM SD. Leave the power plugged in. The picture can jump while it writes, and the panel restarts when it finishes. If it says put HFS.BIN on SD, the file is not on the card. The names hfs.bin and firmware.bin are also accepted.
+
+What it will not do
+
+No account and no monthly fee.
+No gate numbers, no airline timetable, and no delay or cancellation flags. The board cannot mark a flight on time or delayed.
+A board row needs a known city. The panel will not fill one in by guesswork.
+A plane on the board is a plane near the field you picked. That does not prove the flight departed from that field.
+Sunrise, sunset, and the summer or winter change are calculated from the airport. There is no place to type those times.
+The board only lists planes the map has already loaded, inside about 30 miles of the field.
+How full the map and the board look depends on public receivers near that airport.
+
+If a page stays empty
+
+NO WIFI means join the network again from DISPLAY, WIFI.
+none in range means the rings are tight, or the receivers near that airport are quiet. Raise the zoom and wait for the next read, about 10 seconds.
+NOW quiet on the board is the same idea, or the cities are still loading. Leave the board open. One city is tried about every 4 seconds.
+waiting for live weather means the weather feed has not answered yet.
+waiting for live clock means the date has not arrived yet. The sun times follow the date.
+
+Reset
+
+FACTORY is on the Wi-Fi page.
+It clears the saved network, the airport, the range, the tools, and the other settings on this panel.
+After it restarts, join Wi-Fi and pick the airport again.
+BACK and HOME are at the top of the other pages. BACK returns to the page you came from. HOME returns to the map.
